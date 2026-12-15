@@ -9,6 +9,7 @@ Each add-on reads its own file:
 |---|---|
 | ABO Connect | https://andrewluzhets.github.io/addon-news/abo_connect/news.json |
 | MapGen | https://andrewluzhets.github.io/addon-news/mapgen/news.json |
+| OpenSet Connect | https://andrewluzhets.github.io/addon-news/openset_connect/news.json (read from 1.1) |
 
 MapGen 1.1.1 still reads its old address, https://andrewluzhets.github.io/mapgen/news.json (in the `mapgen`
 repo). Until MapGen's next update points here, change that file too when MapGen gets news.
