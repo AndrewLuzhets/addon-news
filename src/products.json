@@ -1,0 +1,22 @@
+{
+  "merger": {
+    "name": "Merger",
+    "url": "https://superhivemarket.com/products/merger---your-tool-for-simplifying-complex-blender-scenes",
+    "blurb": "Messy CAD import in Blender? Merger merges thousands of parts by group, collection or material, links identical copies to one mesh, and colors every part type. Clean scenes in a few clicks."
+  },
+  "openset_connect": {
+    "name": "OpenSet Connect",
+    "url": "https://superhivemarket.com/products/openset-connect",
+    "blurb": "100,000+ free 3D models right in your Blender sidebar: furniture, vehicles, electronics, tools, kitchen gear and more. Browse by thumbnail, click once, and the model drops into your scene."
+  },
+  "abo_connect": {
+    "name": "ABO Connect",
+    "url": "https://superhivemarket.com/products/abo-connect-access-8000-free-high-quality-3d-models",
+    "blurb": "ABO Connect puts a huge library of free furniture, electronics, and decor at your fingertips inside Blender. Stop searching, start creating."
+  },
+  "mapgen": {
+    "name": "MapGen",
+    "url": "https://superhivemarket.com/products/mapgen",
+    "blurb": "Detailed, stylized 3D maps of any real place in Blender in a few clicks, from free map data."
+  }
+}
