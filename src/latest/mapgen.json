@@ -1,5 +1,5 @@
 {
-  "version": "1.1.1",
+  "version": "1.1.2",
   "notes_url": "https://superhivemarket.com/products/mapgen",
-  "whats_new": "Outlines no longer turn back on for layers you switched off when you change between 3D Lines and Grease Pencil. New Help menu (the ? in the panel header): report a problem, request a feature, leave a review or open the guide."
+  "whats_new": "FBX exports keep MapGen's colors. Baked Copy now also bakes trees (one mesh, every tree card facing one way) and labels (one mesh per group)."
 }
