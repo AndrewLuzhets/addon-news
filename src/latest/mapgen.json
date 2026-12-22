@@ -1,5 +1,5 @@
 {
-  "version": "1.1.2",
+  "version": "1.2.0",
   "notes_url": "https://superhivemarket.com/products/mapgen",
-  "whats_new": "FBX exports keep MapGen's colors. Baked Copy now also bakes trees (one mesh, every tree card facing one way) and labels (one mesh per group)."
+  "whats_new": "New Roads controls: Round Corners and Round Ends. Smooth Curves is now separate for each layer. Road ends, junctions and crosswalks look cleaner. Rebuild older maps to use the new road shapes."
 }
