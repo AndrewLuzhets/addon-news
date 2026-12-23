@@ -1,5 +1,5 @@
 {
-  "version": "1.1.0",
+  "version": "1.1.1",
   "notes_url": "https://superhivemarket.com/products/openset-connect/versions",
-  "whats_new": "New in 1.1: 770+ new SimReady models, cleaner scenes, a credits record for every model you import, and support for Blender 5.0."
+  "whats_new": "New in 1.1.1: changing the download folder no longer deletes downloaded models."
 }
