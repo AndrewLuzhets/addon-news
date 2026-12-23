@@ -1,5 +1,5 @@
 {
-  "version": "1.2.0",
+  "version": "1.2.1",
   "notes_url": "https://superhivemarket.com/products/abo-connect-access-8000-free-high-quality-3d-models/versions",
-  "whats_new": "Works right after install, with the pictures inside the add-on. New Favorites menu, collections and a placement row. Needs Blender 5.0 or newer."
+  "whats_new": "Set the size limit to 0 and all your downloaded models now stay on your disk. Moving the download folder is safer too. Needs Blender 5.0 or newer."
 }
